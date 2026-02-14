@@ -1,40 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# Student Management System - Step by Step Guide
 
-## Getting Started
+This project is a simple Student Management System built using Next.js. Below are the main steps and features used in this project to help you understand and follow along.
 
-First, run the development server:
+## 1. Project Setup
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Initialize the Next.js project using `create-next-app`.
+- Basic folder structure is set under `pages/` for routing, and `component/` for reusable components like Navbar.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 2. Navbar & Basic Navigation
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+- A `Navbar` component is implemented in `component/Navbar.jsx` for navigation between Home and Student pages.
+- All pages use this Navbar for a consistent layout.
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+## 3. Home Page (`pages/index.js`)
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+- The Home page displays the overview:
+  - Total number of students
+  - Number of active students
+  - Total classes
+- Data is fetched from backend API endpoints using `fetch`.
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 4. Student Listing (`pages/student/index.jsx`)
 
-## Learn More
+- Lists all students in the system.
+- Each row shows student details and actions (Edit, Delete).
+- Data is fetched from `/api/students`.
+- Delete operation uses a confirmation modal.
+- If no data or error, shows the appropriate message.
 
-To learn more about Next.js, take a look at the following resources:
+## 5. Add Student (`pages/student/add.jsx`)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+- Form to add a new student.
+- User enters name, phone, selects class and section.
+- Validates data (e.g., phone input only allows numbers, spaces, dashes, "+").
+- On submit, sends POST request to `/api/students`.
+- Shows loading, error, or success messages.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 6. Edit Student (`pages/student/edit/[id].jsx`)
 
-## Deploy on Vercel
+- Form pre-filled with existing student data by ID.
+- User can update name, phone, class, section, and status (Active/Inactive).
+- Dynamically updates section options based on selected class.
+- On submit, sends PUT request to update the student.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 7. Backend API
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+- All student, class, and section information is managed via REST API routes under `pages/api/`.
+- The frontend uses these endpoints for CRUD operations.
+
+## 8. Additional Features
+
+- Shows error/success messages as feedback to the user.
+- Simple responsive design using Tailwind CSS.
+
+---
+
+This guide covers the steps and page-by-page functionality so contributors or students can clearly understand how to navigate and modify the project. For more details, open each file and review the React components and API logic.
+
+
+## 9. Database Structure
+
+The database is named `students`. Each table uses an `stu_id` primary key. The main tables include:
+
+- `students` (stu_id, name, phone, class_id, section_id, status)
+- `classes` (class_id, name)
+- `sections` (sec_id, class_id, name)
+
+This structure allows easy management and lookup of students, their classes, and sections.

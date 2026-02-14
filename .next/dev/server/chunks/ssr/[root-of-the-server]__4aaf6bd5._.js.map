@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///E:/CRUD_Template/stu-demo/pages/about/index.jsx"],"sourcesContent":["import React from \"react\";\r\n\r\nconst About = () => (\r\n  <div>\r\n    <h1>About Us</h1>\r\n    <p>\r\n      Welcome to our student management system demo application! <br />\r\n      This project showcases how to manage student data efficiently using modern web technologies.\r\n    </p>\r\n    <ul>\r\n      <li>Built with Next.js and React</li>\r\n      <li>Backend powered by MySQL</li>\r\n      <li>Easy CRUD operations for student data</li>\r\n    </ul>\r\n    <p>\r\n      For more information or feedback, please visit our <a href=\"https://github.com/your-repo\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository</a>.\r\n    </p>\r\n  </div>\r\n);\r\nexport default About"],"names":[],"mappings":";;;;;AAAA;;;AAEA,MAAM,QAAQ,kBACZ,qKAAC;;0BACC,qKAAC;0BAAG;;;;;;0BACJ,qKAAC;;oBAAE;kCAC0D,qKAAC;;;;;oBAAK;;;;;;;0BAGnE,qKAAC;;kCACC,qKAAC;kCAAG;;;;;;kCACJ,qKAAC;kCAAG;;;;;;kCACJ,qKAAC;kCAAG;;;;;;;;;;;;0BAEN,qKAAC;;oBAAE;kCACkD,qKAAC;wBAAE,MAAK;wBAA+B,QAAO;wBAAS,KAAI;kCAAsB;;;;;;oBAAqB;;;;;;;;;;;;;uCAIhJ"}}]
+}

@@ -1,0 +1,12 @@
+{
+  "/": "pages/index.js",
+  "/_app": "pages/_app.js",
+  "/_document": "pages/_document.js",
+  "/_error": "pages/_error.js",
+  "/api/classes": "pages/api/classes.js",
+  "/api/sections": "pages/api/sections.js",
+  "/api/students": "pages/api/students.js",
+  "/student": "pages/student.js",
+  "/student/add": "pages/student/add.js",
+  "/student/edit/[id]": "pages/student/edit/[id].js"
+}

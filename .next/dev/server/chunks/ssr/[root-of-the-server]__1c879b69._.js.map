@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///E:/CRUD_Template/stu-demo/pages/_app.js"],"sourcesContent":["import \"@/styles/globals.css\";\n\nexport default function App({ Component, pageProps }) {\n  return (\n    <>\n       <Layout>\n      <Component {...pageProps} />\n    </Layout>\n    </>\n  );\n}\n"],"names":[],"mappings":";;;;;;;AAEe,SAAS,IAAI,EAAE,SAAS,EAAE,SAAS,EAAE;IAClD,qBACE;kBACG,cAAA,qKAAC;sBACF,cAAA,qKAAC;gBAAW,GAAG,SAAS;;;;;;;;;;;;AAI9B"}}]
+}
